@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Tri Ân 20/11 – Thời học sinh</title>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: "Quicksand", sans-serif;
+            background: linear-gradient(135deg, #ffeaf3, #ffe5cc);
+            text-align: center;
+            padding: 50px 0;
+            position: relative;
+            margin: 0;
+            overflow-x: hidden;
+        }
+
+        .box {
+            background: #ffffffd9;
+            width: 70%;
+            margin: 40px auto;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+            position: relative;
+        }
+
+        .box h2 {
+            color: #e34f8c;
+            margin-bottom: 12px;
+            font-size: 28px;
+        }
+
+        .msg {
+            font-size: 20px;
+            color: #444;
+            line-height: 1.7;
+            text-align: left;
+        }
+
+        .menu {
+            margin-top: 50px;
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+            transition: all 0.3s ease;
+        }
+
+        .item {
+            background: white;
+            width: 230px;
+            padding: 25px;
+            border-radius: 18px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+            transition: 0.3s;
+            cursor: pointer;
+            text-align: center;
+        }
+
+        .item:hover {
+            transform: translateY(-8px) scale(1.05);
+            box-shadow: 0 12px 28px rgba(0,0,0,0.25);
+        }
+
+        .icon {
+            font-size: 50px;
+            margin-bottom: 10px;
+            color: #ff6f91;
+        }
+
+        .item:hover .icon {
+            color: #e34f8c;
+        }
+
+        @media (max-width: 768px) {
+            .menu {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .item {
+                width: 80%;
+            }
+
+            .box {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1 style="color:#d63688; text-shadow:2px 3px 5px rgba(0,0,0,0.2); font-size:42px;">
+        🌸 Tri Ân Ngày Nhà Giáo Việt Nam 20/11 🌸
+    </h1>
+
+    <div class="box">
+        <h2>💗 Lời chúc 20/11</h2>
+        <p class="msg">
+            “Xin gửi đến thầy cô lời tri ân sâu sắc nhất.  
+            Chúc thầy cô luôn mạnh khỏe, hạnh phúc và tràn đầy nhiệt huyết  
+            để tiếp tục dìu dắt bao thế hệ học trò.”
+        </p>
+    </div>
+
+    <div class="menu">
+        <div class="item" onclick="window.open('https://gift2011.onrender.com/#id=691d51cd912af64c0afae790','_blank')">
+            <div class="icon">💌</div>
+            lời chúc ngày 20/11
+        </div>
+
+        <div class="item" onclick="window.open('https://panbap.github.io/galaxylovex/index.html?id=aHR0cHM6Ly9pLmliYi5jby9tNThMNms4MS96NzI0MDAwMzA3NTY5Ni0wMDk5ODczMDM0MmMxYWQ1ZjNjMDJjOGU0NDY0NmEyYy5qcGcsaHR0cHM6Ly9pLmliYi5jby9aemhxTUoxUi96NzIzOTk5MjI4Mzg3NC1hYjg0ZWFhODc2MmIxNzAwMTVhYzlmYzRhZjdhMjA2Zi5qcGcsaHR0cHM6Ly9pLmliYi5jby9RamtqV3FRei96NzIzOTk4Mzc2MTU3MS0wMjFjZWRmODlmYWY0NjkyYzI5MWQwNTEyMzE2N2M1Yy5qcGdodHRwczovL2kuaWJiLmNvLzJZNUQ0cjBNL3o3MjQwMDM0NzM3NDEzLTkyZmM5OGQzODhmOGEyYjljZjcyYTRmYWY0MjEyYzMxLmpwZyxodHRwczovL2kuaWJiLmNvLzJZNUQ0cjBNL3o3MjQwMDM0NzM3NDEzLTkyZmM5OGQzODhmOGEyYjljZjcyYTRmYWY0MjEyYzMxLmpwZw==&texts=Q0jDmkMgQ8OUIDIwLzExIFZVSSBW4bq6LENIw5pDIEPDlCAyMC8xMSBWVUkgVuG6ug==&music=','_blank')">
+            <div class="icon">🎶</div>
+            1 xíu sự dễ thương
+        </div>
+
+        <div class="item" onclick="window.open('https://www.youtube.com/watch?si=9wW5ZgGm3AXP4TTl&v=gxa7x35iK5U&feature=youtu.be','_blank')">
+            <div class="icon">🎥</div>
+            video kết thúc
+        </div>
+    </div>
+
+</body>
+</html> 
